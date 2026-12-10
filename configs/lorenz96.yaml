@@ -1,0 +1,31 @@
+# Lorenz-96/L8: eight-variable chaotic system, closed-loop generation.
+data:
+  task_name: lorenz96
+  n: 8
+  warmup: 500
+  train: 2000
+  val: 2000
+  test: 2000
+  num_chunks: 20
+  vpt_threshold: 0.4
+
+reservoir:
+  mode: sparse
+  init_size: 2
+  init_density: 1
+  p_input: 1
+  p_output: 1
+  use_spectral_radius: false
+
+evolution:
+  enabled: true
+  cycles: 1000
+  s_add: 25
+  s_delete: 0.5
+  max_size: 100
+  yadav_addition: false
+
+hpo:
+  study_name: lorenz96-l8-fegr
+  hpo_seeds: [10, 20, 30, 40, 50]
+  n_trials: 100

@@ -1,0 +1,11 @@
+name: fegr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - pyyaml
+  - pip
+  - pip:
+      - optuna>=3.6

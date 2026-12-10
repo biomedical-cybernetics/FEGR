@@ -1,0 +1,30 @@
+# Santa Fe Laser: real measured chaotic intensity series, closed-loop generation.
+data:
+  task_name: santafe_laser
+  warmup: 500
+  train: 3000
+  val: 3000
+  test: 3000
+  num_chunks: 20
+  vpt_threshold: 0.4
+
+reservoir:
+  mode: sparse
+  init_size: 2
+  init_density: 1
+  p_input: 1
+  p_output: 1
+  use_spectral_radius: false
+
+evolution:
+  enabled: true
+  cycles: 1000
+  s_add: 25
+  s_delete: 0.5
+  max_size: 100
+  yadav_addition: false
+
+hpo:
+  study_name: santafe-laser-fegr
+  hpo_seeds: [10, 20, 30, 40, 50]
+  n_trials: 100

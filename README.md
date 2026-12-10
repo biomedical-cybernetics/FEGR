@@ -6,8 +6,7 @@ scaling-invariant weight sampling and exhaustive node addition*.
 The reservoir is evolved by task performance: nodes are added and deleted, and a
 change is kept only if it improves validation error. Recurrent connectivity is
 **binary** — every existing link has the same magnitude, set once by `theta` at
-attachment. There is no weight-distribution menu and no attachment-strategy
-menu. The only input-weight choice is uniform (main experiments) or binary
+attachment. The input-weight choice is uniform (main experiments) or binary
 (the `W_in` ablation).
 
 ## Install

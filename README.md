@@ -23,8 +23,6 @@ or, with pip:
 pip install -r requirements.txt
 ```
 
-No compilation, no `graph-tool`, no `numba`.
-
 ## Quick start
 
 ```bash
